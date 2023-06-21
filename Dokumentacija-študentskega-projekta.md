@@ -1,4 +1,3 @@
-# Dokumentacija študentskega projekta
 
 ## Povzetek projektnih specifikacij
 
